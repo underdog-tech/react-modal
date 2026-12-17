@@ -2,6 +2,16 @@
 
 All notable changes to this project will be documented in this file.
 
+## 4.1.x Releases
+
+- `4.1.x` Releases - [4.1.0](#410)
+
+### 4.1.0
+
+#### Added
+
+- Adds the `pinwheel_link_version` query parameter as a namespaced alternative to `version` for selecting the Link version. If `pinwheel_link_version` is supplied, it will override `version` in case of naming collisions. Fallback Link version to Link v4 is unchanged.
+
 ## 4.0.x Releases
 
 - `4.0.x` Releases - [4.0.1](#401) | [4.0.2](#402)
